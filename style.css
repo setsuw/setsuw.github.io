@@ -6,7 +6,7 @@
 a {
     color: #89b4fa;
 }
-
+/* maybe i can make h1 mauve, h2 pink, h3 flamingo, and h4 rosewater? */
 h1 {
     color: #bac2de;
 }
@@ -19,14 +19,21 @@ body {
   font-family: 'Courier New', monospace;
 }
 
+height:1px;
 hr {
-  height:2px;
   border-width:0;
-  background-color:#45475a;
+  background-color:#cba6f7;
 }
 
 #main {
   width:800px;
+  margin-left:10px;
+}
+
+.tree {
+  position:fixed;
+  bottom:0;
+  right:0;
 }
 
 @media screen and (max-width: 800px) {
